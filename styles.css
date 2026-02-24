@@ -1,0 +1,638 @@
+/* Dark Mode Theme - Enhanced */
+body {
+    background: #121212;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Glowing Pink Accents */
+:root {
+    --pink-accent: #ff69b4;
+    --pink-glow: 0 0 15px rgba(255, 105, 180, 0.7);
+    --dark-bg: #1e1e1e;
+    --darker-bg: #121212;
+}
+
+/* Header with Neon Effect */
+header {
+    background: linear-gradient(to right, #ff69b4, #37096f);
+    padding: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    position: relative;
+    border-bottom: 1px solid var(--pink-accent);
+}
+
+h1, h2, h3 {
+    text-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+}
+
+/* Enhanced Login Section */
+.login-section {
+    background: var(--dark-bg);
+    padding: 2rem;
+    border-radius: 12px;
+    width: 320px;
+    margin: 2rem auto;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    border: 1px solid #333;
+}
+
+.login-section input {
+    background: #2e2e2e;
+    color: white;
+    border: 1px solid #444;
+    transition: all 0.3s ease;
+}
+
+.login-section input:focus {
+    border-color: var(--pink-accent);
+    box-shadow: var(--pink-glow);
+    outline: none;
+}
+
+/* Profile Circle - Glowing Effect */
+.profile-circle {
+    background: var(--pink-accent);
+    box-shadow: 0 0 15px var(--pink-accent);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.profile-circle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px var(--pink-accent);
+}
+
+/* Dropdown Menu - Dark Theme */
+.dropdown-content {
+    background: #2e2e2e;
+    border: 1px solid #444;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.dropdown-content a {
+    color: #121212 !important;
+    transition: all 0.2s;
+}
+
+.dropdown-content a:hover {
+    background: #3e3e3e !important;
+    color: var(--pink-accent) !important;
+    padding-left: 20px;
+}
+
+/* Modal Enhancements */
+.modal-content {
+    background: var(--dark-bg);
+    border: 1px solid #444;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    animation: modalFadeIn 0.4s ease-out;
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Star Rating - Enhanced */
+.stars span {
+    transition: all 0.3s;
+    text-shadow: 0 0 5px rgb(255, 255, 0);
+}
+
+.stars span:hover {
+    transform: scale(1.2);
+}
+
+/* Movie Cards - Hover Effects */
+.movie {
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.movie:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(255, 105, 180, 0.3);
+    z-index: 10;
+}
+
+/* Buttons - Animated Gradient */
+button {
+    background: linear-gradient(45deg, #ff69b4, #ff8e53);
+    background-size: 200% auto;
+    transition: all 0.5s;
+    position: relative;
+    overflow: hidden;
+}
+
+button:hover {
+    background-position: right center;
+    box-shadow: 0 5px 20px rgba(255, 105, 180, 0.6);
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+/* Dashboard Modal - Enhanced */
+#dashboard-modal .modal-content {
+    background: #1e1e1e;
+    color: white;
+}
+
+.favorite-item {
+    background: #2e2e2e;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.favorite-item:hover {
+    background: #3e3e3e;
+    transform: translateX(5px);
+}
+
+.remove-favorite {
+    background: #ff4757;
+    transition: all 0.3s;
+}
+
+.remove-favorite:hover {
+    background: #ff6b81;
+    box-shadow: 0 0 10px rgba(255, 107, 129, 0.6);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--pink-accent);
+    border-radius: 4px;
+}
+
+/* Pulse Animation for Call-to-Action */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.rate-us button {
+    animation: pulse 2s infinite;
+}
+
+/* Original CSS Below - Preserved Exactly */
+/* (All your original CSS remains unchanged below this point) */
+/* Dark Mode Theme */
+body {
+    background: #121212;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Login Section */
+.login-section {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    margin: 20px auto;
+}
+
+.login-section input {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.login-section button {
+    background: #ff69b4;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Profile Circle */
+.profile-circle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    background-color: #ff69b4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Dropdown menu - light gray background */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color: #f8f8f8;  /* Light gray */
+    min-width: 120px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 101;
+    border-radius: 4px;
+    padding-top: 5px;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.profile-circle:hover .dropdown-content {
+    display: block;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+}
+
+.modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    color: white;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #ff69b4;
+}
+
+.close:hover {
+    color: #ff66b2;
+}
+
+.stars {
+    margin: 20px 0;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.stars span {
+    color: #ccc;
+    transition: color 0.3s;
+}
+
+.stars span.active {
+    color: #ffcc00;
+}
+
+textarea {
+    width: 100%;
+    height: 100px;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #2e2e2e;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+textarea::placeholder {
+    color: #ccc;
+}
+
+button.submit-rating {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #ff69b4;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button.submit-rating:hover {
+    background-color: #ff66b2;
+}
+
+/* Rate Us Section */
+.rate-us {
+    margin: 20px 0;
+}
+
+.rate-us button {
+    background: #ff69b4;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Trending Movies Section */
+.trending-section {
+    text-align: center;
+    margin: 20px;
+}
+
+/* Horizontal Scrolling for Movies */
+.movie-list {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: #ff69b4 #1e1e1e;
+}
+
+.movie-list::-webkit-scrollbar {
+    height: 8px;
+}
+
+.movie-list::-webkit-scrollbar-thumb {
+    background: #ff69b4;
+    border-radius: 10px;
+}
+
+/* Movie Cards */
+.movie {
+    flex: 0 0 auto;
+    width: 150px;
+    background: #1e1e1e;
+    border-radius: 8px;
+    text-align: center;
+    padding: 10px;
+    color: #fff;
+}
+
+.movie img {
+    width: 100%;
+    border-radius: 9px;
+}
+
+/* Genre Page Buttons */
+.genre-selection {
+    margin: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.genre-btn {
+    background: #ff69b4;
+    color: white;
+    padding: 15px 20px;
+    margin: 10px;
+    width: 45%;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.genre-btn:hover {
+    background: #d14e8c;
+}
+
+/* Main Container */
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 15px rgba(255, 192, 203, 0.3);
+}
+
+/* Headings */
+h2 {
+    color: #ff8fb1;
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+/* Buttons */
+button {
+    display: block;
+    width: 80%;
+    max-width: 300px;
+    margin: 10px auto;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    background-color: #ff8fb1;
+    color: #121212;
+}
+
+button:hover {
+    background-color: #ff5c8d;
+    box-shadow: 0px 0px 10px rgba(255, 92, 141, 0.5);
+    transform: scale(1.05);
+}
+
+/* Question Containers */
+.question-container {
+    display: none;
+    padding: 20px;
+}
+
+/* Show First Question */
+#question-1 {
+    display: block;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Fantasy Theme */
+.fantasy-theme {
+    background-color: #1a1a2e;
+    color: #ffccff;
+    text-shadow: 0px 0px 10px rgba(255, 192, 255, 0.6);
+}
+
+/* Fantasy Buttons */
+.fantasy-btn {
+    background: #9b59b6;
+    color: white;
+    padding: 12px 20px;
+    width: 90%;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.fantasy-btn:hover {
+    background: #8e44ad;
+    box-shadow: 0px 0px 10px rgba(155, 89, 182, 0.5);
+    transform: scale(1.05);
+}
+
+/* Glow Effect for Questions */
+.fantasy-question {
+    font-size: 22px;
+    color: #ff99ff;
+    text-shadow: 0px 0px 15px rgba(255, 153, 255, 0.8);
+}
+/* Recommendations Window Styles */
+.recommendations-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.movie-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.movie-item:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+.movie-item img {
+    width: 120px;
+    height: 180px;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 4px;
+}
+
+.movie-details {
+    flex-grow: 1;
+}
+
+.movie-details h3 {
+    margin-top: 0;
+    color: #fafffc;
+}
+
+.age-rating {
+    display: inline-block;
+    padding: 2px 6px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    font-size: 0.8em;
+    margin-top: 5px;
+}
+
+/* Dashboard Modal */
+#dashboard-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+    background-color: #111010;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 800px;
+    border-radius: 8px;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.favorite-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.favorite-item img {
+    width: 80px;
+    height: 120px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+.favorite-details {
+    flex-grow: 1;
+}
+
+.remove-favorite {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommendation System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Movie Recommendation System</h1>
+        <div id="user-profile" class="profile-circle" style="display: none;">
+            <span id="profile-initial"></span>
+            <div class="dropdown-content">
+                <a href="#" id="dashboard-link">📊 Dashboard</a>
+                <a href="#" onclick="signOut()">Sign Out</a>
+            </div>
+        </div>
+
+        <!-- Add this modal for dashboard -->
+<div id="dashboard-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeDashboard()">&times;</span>
+        <h2>Your Favorites</h2>
+        <div id="favorites-container"></div>
+    </div>
+</div>
+    </header>
+
+    <div id="logout-message" style="display: none; background-color: #d4edda; color: #155724; padding: 10px; text-align: center; margin: 10px auto; max-width: 500px; border-radius: 5px;"></div>
+
+    <section class="login-section">
+        <h2>Login</h2>
+        <input type="text" id="login-username" placeholder="Username">
+        <input type="password" id="login-password" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p>Don't have an account? <a href="#" onclick="openSignUpModal()" style="color: #e94ec5;">Sign Up</a></p>
+    </section>
+
+    <div id="signUpModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSignUpModal()">&times;</span>
+            <h2>Sign Up</h2>
+            <input type="text" id="signup-username" placeholder="Username">
+            <input type="password" id="signup-password" placeholder="Password">
+            <button onclick="signUp()">Sign Up</button>
+        </div>
+    </div>
+
+    <section class="rate-us">
+        <h2>Rate Us</h2>
+        <button onclick="openRatingModal()">⭐ Rate Now</button>
+    </section>
+
+    <section class="trending-section">
+        <h2>Trending Movies</h2>
+        <div id="trending-movies" class="movie-list"></div>
+    </section>
+
+    <div id="ratingModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeRatingModal()">&times;</span>
+            <h2>Rate Us</h2>
+            <p>How would you rate your experience?</p>
+            <div class="stars">
+                <span onclick="rate(1)">☆</span>
+                <span onclick="rate(2)">☆</span>
+                <span onclick="rate(3)">☆</span>
+                <span onclick="rate(4)">☆</span>
+                <span onclick="rate(5)">☆</span>
+            </div>
+            <textarea id="feedback" placeholder="Your feedback (optional)"></textarea>
+            <button onclick="submitRating()">Submit</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

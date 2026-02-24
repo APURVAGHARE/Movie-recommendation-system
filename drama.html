@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drama Movie Preferences 🎭</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Drama Movie Preferences 🎭</h2>
+
+        <!-- Movies or Web Series Selection -->
+        <div class="question-container" id="selection-container" style="display: block;">
+            <h3>Do you prefer Movies or Web Series?</h3>
+            <button onclick="chooseType('Movies')">🎬 Movies</button>
+            <button onclick="chooseType('Web Series')">📺 Web Series</button>
+        </div>
+
+        <!-- OTT Platform Selection -->
+        <div id="ott-container" style="display: none;">
+            <h3>Select Your Preferred OTT Platform</h3>
+            <button onclick="selectOTT('Netflix')">🎬 Netflix</button>
+            <button onclick="selectOTT('Prime Video')">📺 Prime Video</button>
+            <button onclick="selectOTT('Jio Cinema')">🎥 Jio Cinema</button>
+            <button onclick="selectOTT('Hotstar')">🔥 Hotstar</button>
+            <button onclick="selectOTT('Zee5')">🌟 Zee5</button>
+        </div>
+
+        <!-- Language Selection -->
+        <div id="language-container" style="display: none;">
+            <h3>Select Your Preferred Language</h3>
+            <button onclick="selectLanguage('English')">🇬🇧 English</button>
+            <button onclick="selectLanguage('Hindi')">🇮🇳 Hindi</button>
+            <button onclick="selectLanguage('Marathi')">🇲🇭 Marathi</button>
+            <button onclick="selectLanguage('South Dubbed')">🇮🇳 South Dubbed</button>
+        </div>
+
+        <!-- Recommendations Container -->
+        <div id="recommendation-container" style="display: none;">
+            <h3>Here are your personalized comedy recommendations!</h3>
+            <ul id="recommendation-list"></ul>
+        </div>
+    </div>
+
+    <script src="drama.js"></script>
+</body>
+</html>
